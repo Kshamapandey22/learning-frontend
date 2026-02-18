@@ -1,7 +1,7 @@
 import {useState} from 'react'
 export default function Counter(){
     const [count,setCount]=useState(0);
-    //
+    
     function handleIncrement(){
         setCount(count=>count+1);
         
